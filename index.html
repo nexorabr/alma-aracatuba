@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Alma Padaria Artesanal | Araçatuba</title>
+<meta name="description" content="Folhados, croissants, matcha e docinhos na R. Humaitá, 630, Araçatuba. Monte o pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#0b1530;--noite2:#16254d;--vidro:#e6ecf2;--mor:#d8334a;--pist:#a9c27a;--mad:#b98250;--creme:#f7f5f0;--tx:#14192b}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Epilogue,sans-serif;color:var(--tx);background:var(--creme)}
+h1,h2,h3{font-family:Literata,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+.w{width:min(1160px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+.rot{font:700 12px/1 Epilogue;letter-spacing:.18em;text-transform:uppercase;color:var(--mor);margin-bottom:16px;display:block}
+.esc .rot{color:var(--pist)}
+h2{font-size:clamp(32px,6vw,54px);margin-bottom:18px}
+/* prateleira de vidro: linha fina com marcas */
+.prat{height:14px;background:linear-gradient(var(--vidro),var(--vidro)) 0 0/100% 2px no-repeat,repeating-linear-gradient(90deg,rgba(11,21,48,.25) 0 1px,transparent 1px 48px) 0 2px/100% 12px no-repeat}
+.esc{background:var(--noite);color:#eef1f7}
+.esc .prat{background:linear-gradient(#41527f,#41527f) 0 0/100% 2px no-repeat,repeating-linear-gradient(90deg,rgba(230,236,242,.3) 0 1px,transparent 1px 48px) 0 2px/100% 12px no-repeat}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--mor);color:#fff;text-decoration:none;font-weight:700;border-radius:3px}
+.btn.alt{background:transparent;border:1.5px solid #8fa0c8;color:#fff}
+/* topo */
+.top{background:var(--noite);color:#fff;padding:0}
+.top .ft{aspect-ratio:4/3;overflow:hidden}
+.top .ft img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px 20px 56px}
+.marca{font:600 15px Literata;letter-spacing:.3em;text-transform:uppercase;color:var(--pist);margin-bottom:22px;display:block}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:20px}
+.top h1 em{font-style:italic;color:#ffb3bd;font-weight:400}
+.top p{max-width:34ch;color:#cdd5e8;margin-bottom:28px}
+.bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:860px){.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(820px,100svh)}.top .tx{order:-1;padding:96px 48px 72px max(24px,calc((100vw - 1160px)/2));align-self:center}.top .ft{aspect-ratio:auto;height:100%}}
+/* nota */
+.nota{background:var(--vidro);padding:26px 0}
+.nota .w{display:flex;gap:14px 36px;flex-wrap:wrap;align-items:baseline;justify-content:space-between}
+.nota b{font:600 44px Literata}.nota span{font-size:15px}
+/* vitrine */
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 16px;margin-top:36px}
+@media(min-width:860px){.grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 28px}}
+.it{min-width:0}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--vidro);margin-bottom:14px}
+.ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:0;top:14px;background:var(--noite);color:#fff;font:700 12px Epilogue;letter-spacing:.14em;padding:6px 12px 6px 10px}
+.it h3{font-size:22px;margin-bottom:6px}.it p{font-size:15px;color:#4a5068;margin-bottom:14px}
+.pede{display:inline-block;color:var(--mor);font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding:12px 0 2px;font-size:15px}
+/* loja */
+.loja .dois{display:grid;gap:28px;margin-top:34px}
+.loja .pic{aspect-ratio:3/4}.loja .pic img{width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){.loja .dois{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}}
+.loja p.l{max-width:56ch;color:#c3cce3}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.gal figure:nth-child(1){grid-column:1/-1}.gal figure:nth-child(1) .pic{aspect-ratio:4/3}
+.gal .pic{aspect-ratio:3/4}.gal .pic img{width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal figure:nth-child(1){grid-column:auto}.gal figure:nth-child(1) .pic{aspect-ratio:3/4}}
+/* depoimentos */
+.dep{display:grid;gap:18px;margin-top:30px}
+@media(min-width:860px){.dep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+blockquote{background:var(--noite2);padding:28px 24px;border-top:3px solid var(--pist)}
+blockquote p{font:italic 400 19px/1.5 Literata;margin-bottom:18px}
+blockquote cite{font:700 13px Epilogue;font-style:normal;letter-spacing:.08em;color:var(--pist)}
+/* pedido */
+.ped{background:var(--vidro)}
+[data-pedido]{max-width:720px;margin-top:28px}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+legend{font:600 22px Literata;margin-bottom:14px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;background:#fff;border:1.5px solid #b8c4d6;font-size:15px}
+[data-pedido] label:has(input[type=checkbox]):has(input:checked){background:var(--noite);color:#fff;border-color:var(--noite)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--mor);outline-offset:2px}
+[data-pedido] input[type=text]{border:1.5px solid #b8c4d6;padding:0 14px;margin:8px 0 18px;background:#fff;font-family:inherit}
+[data-msg]{background:#fff;border-left:4px solid var(--mor);padding:14px 16px;margin-bottom:20px;font-size:15px}
+/* dúvidas */
+details{border-bottom:1px solid #cbd3e0}
+summary{font:600 20px Literata;padding:14px 0}
+details p{padding:0 0 18px;max-width:60ch;color:#444b63}
+.faq{max-width:760px;margin-top:26px}
+/* horário */
+.hor{display:grid;gap:36px;margin-top:30px}
+@media(min-width:860px){.hor{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #41527f}
+.hor address{font-style:normal;font-size:20px;line-height:1.5;margin-bottom:22px}
+footer{background:#060d20;color:#8d9abb;padding:34px 20px 110px;font-size:14px;text-align:center}
+/* botão fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .4s cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fixo.on{transform:none}
+@media(min-width:860px){.fixo{display:none}footer{padding-bottom:34px}}
+</style></head><body>
+<header class="top">
+ <div class="tx w0"><span class="marca" data-abre="0">Alma · Padaria Artesanal</span>
+ <h1 data-abre="1">Folhados, croissants e <em>docinhos</em> na vitrine.</h1>
+ <p data-abre="2">Padaria artesanal na R. Humaitá, em Araçatuba. Escolha o que quer e envie o pedido direto no WhatsApp.</p>
+ <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn alt" href="#vitrine">Ver a vitrine</a></div></div>
+ <div class="ft"><img src="img/flow-a.jpg" alt="Folhado de morango com café preto sobre a mesa de madeira" fetchpriority="high"></div>
+</header>
+<div class="nota"><div class="w"><div><b>4,8</b> <span>nota no Google</span></div><span>198 avaliações de clientes</span><span>R. Humaitá, 630 · Vila Mendonça</span></div></div>
+
+<section id="vitrine"><div class="w"><span class="rot">A vitrine</span><h2>Seis para começar.</h2><p style="max-width:52ch">Cada item abre uma mensagem pronta no WhatsApp. Valores e disponibilidade do dia, a gente confirma na conversa.</p>
+<div class="grade">
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/folhado.jpg" alt="Folhado de morango" loading="lazy"><span class="tag">Nº 01</span></div><h3>Folhado de morango</h3><p>Massa folhada quadrada com creme e morangos frescos, açúcar de confeiteiro por cima.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Folhado%20de%20morango." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/croissant.jpg" alt="Croissant com creme e cacau" loading="lazy"><span class="tag">Nº 02</span></div><h3>Croissant com creme e cacau</h3><p>Croissant coberto de creme e cacau em pó, servido em prato azul-claro.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Croissant%20com%20creme%20e%20cacau." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/danish.jpg" alt="Folhado de recheio dourado" loading="lazy"><span class="tag">Nº 03</span></div><h3>Folhado de recheio dourado</h3><p>Folhado quadrado com recheio gratinado no centro.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Folhado%20de%20recheio%20dourado." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/muffin.jpg" alt="Muffin de frutas vermelhas" loading="lazy"><span class="tag">Nº 04</span></div><h3>Muffin de frutas vermelhas</h3><p>Muffin na forminha marrom, com frutas vermelhas à vista.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Muffin%20de%20frutas%20vermelhas." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/matcha.jpg" alt="Matcha gelado" loading="lazy"><span class="tag">Nº 05</span></div><h3>Matcha gelado</h3><p>Copo alto de matcha gelado com camada de calda vermelha no fundo.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Matcha%20gelado." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it" data-entra="sobe"><div class="ph"><img src="img/docinhos.jpg" alt="Docinhos da vitrine" loading="lazy"><span class="tag">Nº 06</span></div><h3>Docinhos da vitrine</h3><p>Bandeja de docinhos redondos em laranja, amarelo, vermelho, branco e chocolate.</p><a data-btn class="pede" href="https://wa.me/5518991855981?text=Oi%2C%20Alma%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Docinhos%20da%20vitrine." target="_blank" rel="noopener">Pedir este</a></article>
+</div></div></section>
+<div class="prat"></div>
+
+<section class="esc loja"><div class="w"><span class="rot">A casa</span><h2 data-palavras>Parede azul-noite, prateleiras de madeira e uma vitrine de vidro cheia.</h2>
+<div class="dois"><div data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcão de vidro com folhados, prateleiras de madeira e parede azul-noite" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/flow-c.jpg" alt="Vitrine de vidro com croissants e folhados" loading="lazy"></div></div></div>
+<p class="l" style="margin-top:26px">É ali que ficam os croissants, os folhados e os docinhos. Quem já foi conta que o lugar é acolhedor e tranquilo.</p></div></section>
+
+<section><div class="w"><span class="rot">De perto</span><h2>O que sai da vitrine.</h2>
+<div class="gal"><figure data-entra="foto"><div class="pic"><img src="img/flow-b.jpg" alt="Folhado e muffin na mesa de madeira" loading="lazy"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/flow-d.jpg" alt="Docinhos coloridos na bandeja de vidro" loading="lazy"></div></figure><figure data-entra="foto"><div class="pic"><img src="img/verde.jpg" alt="Folhado com folhas verdes no centro" loading="lazy"></div></figure></div></div></section>
+<div class="prat"></div>
+
+<section class="esc"><div class="w"><span class="rot">No Google</span><h2>4,8 em 198 avaliações.</h2>
+<div class="dep">
+<blockquote data-entra="sobe"><p>“Um lugar acolhedor e tranquilo. Os doces são equilibrados e saborosos. Tem uma variedade de opções de croissant e massa folhada.”</p><cite>AMANDA M. · NO GOOGLE · 5 ESTRELAS</cite></blockquote>
+<blockquote data-entra="sobe"><p>“Primeira vez no local e já me apaixonei! É o único lugar da cidade que conheço que tem matcha, e as vitrines são simplesmente de encher os olhos, me senti na França.”</p><cite>ANA L. · NO GOOGLE · 5 ESTRELAS</cite></blockquote>
+<blockquote data-entra="sobe"><p>“Maravilhoso de mais, super recomendo a ir, vc vai se apaixonar”</p><cite>CÉSAR M. · NO GOOGLE · 5 ESTRELAS</cite></blockquote>
+</div></div></section>
+
+<section class="ped" id="pedido"><div class="w"><span class="rot">Monte o pedido</span><h2>Escolha e envie.</h2><p>Marque o que quer. A mensagem se escreve sozinha e abre no WhatsApp da Alma.</p>
+<form data-pedido="5518991855981" data-oi="Oi, Alma! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="folhado de morango" checked>folhado de morango</label><label><input type="checkbox" value="croissant">croissant</label><label><input type="checkbox" value="folhado de recheio dourado">folhado de recheio dourado</label><label><input type="checkbox" value="muffin">muffin</label><label><input type="checkbox" value="matcha gelado">matcha gelado</label><label><input type="checkbox" value="docinhos">docinhos</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Alma! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5518991855981" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section><div class="w"><span class="rot">Dúvidas</span><h2>Antes de pedir.</h2><div class="faq">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens em “Monte o pedido” e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sexta, das 9h às 19h. Sábado, das 9h às 18h. Segunda e domingo, fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: R. Humaitá, 630, Vila Mendonça, Araçatuba. Está no mapa do Google como “Alma Padaria Artesanal”.</p></details>
+<details><summary>Tem mais fotos?</summary><p>No Instagram @almapadaria.</p></details>
+</div></div></section>
+
+<section class="esc"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha até a vitrine.</h2>
+<div class="hor"><div><address>Alma Padaria Artesanal<br>R. Humaitá, 630<br>Vila Mendonça, Araçatuba – SP<br>16015-090</address>
+<a data-btn class="btn" href="https://wa.me/5518991855981" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sexta</span><span>9h às 19h</span></li><li><span>Sábado</span><span>9h às 18h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div></div></section>
+<footer>Alma Padaria Artesanal · Araçatuba · @almapadaria</footer>
+<a data-btn class="btn fixo" href="#pedido">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>addEventListener('scroll',function(){document.querySelector('.fixo').classList.toggle('on',scrollY>innerHeight*.9&&document.querySelector('#pedido').getBoundingClientRect().top>innerHeight*.5)},{passive:true})</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
